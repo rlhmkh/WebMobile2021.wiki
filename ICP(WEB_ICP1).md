@@ -19,3 +19,6 @@ Most of the examples are demonstrating how Github works.
 8. Displays the issue created.
 (file:///C:/Users/RJ%20Hughes/Documents/GitHub/WebMobile2021/ICP1/Documentation/2021-08-30%20(5).png)
 9. There where no previous repos for forking
+
+Video:
+file:///C:/Users/RJ%20Hughes/Documents/Zoom/2021-08-30%2023.09.55%20Richard%20Hughes%20Jr's%20Personal%20Meeting%20Room%209218402244/zoom_0.mp4
